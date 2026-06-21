@@ -1,0 +1,1120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maya Sree Fashion | Premium Indian Ethnic & Festive Wear</title>
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Discover premium Indian ethnic wear, sarees, kurtis, and designer festive sets at Maya Sree Fashion. Handpicked styles designed for ultimate comfort and elegance.">
+    <meta name="keywords" content="Maya Sree Fashion, ethnic wear, Indian clothing, kurtas, designer sets, festive wear, wedding collection, kids wear, Coimbatore fashion">
+    <meta name="author" content="Maya Sree Fashion">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="icon" href="https://mayasreefashion.com/wp-content/uploads/2026/06/cropped-MS-Signature-Blouses-32x32.png" sizes="32x32">
+    
+    <!-- Custom Style Sheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 1. Announcement Bar -->
+    <div class="announcement-bar">
+        <div class="announcement-slider">
+            <div class="announcement-slide active">
+                <span><i class="fa-solid fa-truck"></i> Free Shipping Above ₹999</span>
+                <span>|</span>
+                <span><i class="fa-solid fa-rotate-left"></i> Easy Exchange & Returns</span>
+            </div>
+            <div class="announcement-slide">
+                <span><i class="fa-solid fa-shield-halved"></i> Secure Payments</span>
+                <span>|</span>
+                <span><i class="fa-solid fa-heart"></i> Trusted by 1000+ Customers</span>
+            </div>
+            <div class="announcement-slide">
+                <span><i class="fa-solid fa-phone"></i> Customer Support: 98943 89653</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- 2. Main Header & Navigation -->
+    <header class="main-header">
+        <div class="header-container">
+            <!-- Brand Logo -->
+            <div class="brand-logo">
+                <a href="#" class="logo-link">
+                    <img src="https://mayasreefashion.com/wp-content/uploads/2026/06/maya-sree-new-logo.png" alt="Maya Sree Fashion Logo" class="header-logo-img">
+                    <div class="logo-text">
+                        <span class="brand-name">MAYA SREE</span>
+                        <span class="brand-sub">SOUTH INDIAN FASHION</span>
+                    </div>
+                </a>
+            </div>
+
+            <!-- Search Bar -->
+            <div class="search-bar-container">
+                <form class="search-form" onsubmit="event.preventDefault();">
+                    <input type="text" placeholder="Search stretchable blouse, kids cotton wear..." class="search-input" id="searchInput">
+                    <button type="submit" class="search-btn"><i class="fa-solid fa-magnifying-glass"></i></button>
+                </form>
+                <!-- Search Auto-suggest -->
+                <div class="search-suggestions" id="searchSuggestions">
+                    <div class="suggestion-item">Readymade Blouse</div>
+                    <div class="suggestion-item">Kurta Set</div>
+                    <div class="suggestion-item">Baby Girls Floral Dress</div>
+                    <div class="suggestion-item">Polo T-Shirts</div>
+                </div>
+            </div>
+
+            <!-- Header Action Icons -->
+            <div class="header-actions">
+                <a href="#" class="action-item" title="Account">
+                    <i class="fa-regular fa-user"></i>
+                    <span>Account</span>
+                </a>
+                <a href="#" class="action-item" title="Wishlist">
+                    <i class="fa-regular fa-heart"></i>
+                    <span>Wishlist</span>
+                </a>
+                <a href="#" class="action-item cart-trigger" title="Shopping Cart">
+                    <div class="cart-icon-wrapper">
+                        <i class="fa-solid fa-bag-shopping"></i>
+                        <span class="cart-badge">2</span>
+                    </div>
+                    <span>Cart</span>
+                </a>
+                <a href="https://wa.me/919894389653" target="_blank" class="whatsapp-btn-header">
+                    <i class="fa-brands fa-whatsapp"></i> Chat on WhatsApp
+                </a>
+                
+                <!-- Mobile Navigation Trigger -->
+                <button class="mobile-menu-trigger" id="mobileMenuOpen">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- 3. Navigation Menu (Desktop) -->
+        <nav class="desktop-navigation">
+            <ul class="nav-links">
+                <li class="has-dropdown">
+                    <a href="#">Womens <i class="fa-solid fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="#">Readymade Blouse</a></li>
+                        <li><a href="#">Kurta Set</a></li>
+                        <li><a href="#">Kurtis</a></li>
+                        <li><a href="#">Maxi Dresses</a></li>
+                    </ul>
+                </li>
+                <li class="has-dropdown">
+                    <a href="#">Boys & Girls <i class="fa-solid fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="#">Girls T-Shirts</a></li>
+                        <li><a href="#">Baby Girls Dresses</a></li>
+                        <li><a href="#">Boys T-Shirts</a></li>
+                        <li><a href="#">Kids Pant Sets</a></li>
+                    </ul>
+                </li>
+                <li><a href="#">Mens Wear</a></li>
+                <li><a href="#">Trending Now</a></li>
+                <li><a href="#">Manufacturer Wholesale</a></li>
+                <li><a href="#">About Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Mobile Drawer Navigation -->
+    <div class="mobile-drawer" id="mobileDrawer">
+        <div class="drawer-header">
+            <div class="drawer-title">MAYA SREE FASHION</div>
+            <button class="drawer-close" id="mobileMenuClose"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <ul class="mobile-nav-links">
+            <li>
+                <a href="#" class="mobile-dropdown-toggle">Womens <i class="fa-solid fa-chevron-down"></i></a>
+                <ul class="mobile-submenu">
+                    <li><a href="#">Readymade Blouse</a></li>
+                    <li><a href="#">Kurta Set</a></li>
+                    <li><a href="#">Kurtis</a></li>
+                    <li><a href="#">Maxi Dresses</a></li>
+                </ul>
+            </li>
+            <li>
+                <a href="#" class="mobile-dropdown-toggle">Kids <i class="fa-solid fa-chevron-down"></i></a>
+                <ul class="mobile-submenu">
+                    <li><a href="#">Girls T-Shirts</a></li>
+                    <li><a href="#">Baby Girls Dresses</a></li>
+                    <li><a href="#">Boys T-Shirts</a></li>
+                </ul>
+            </li>
+            <li><a href="#">Mens Wear</a></li>
+            <li><a href="#">Trending Now</a></li>
+            <li><a href="#">Manufacturer Wholesale</a></li>
+            <li><a href="#">About Us</a></li>
+        </ul>
+    </div>
+    <div class="drawer-overlay" id="drawerOverlay"></div>
+
+    <!-- 4. Hero Carousel Section -->
+    <section class="hero-section">
+        <div class="hero-carousel" id="heroCarousel">
+            <!-- Slide 1 -->
+            <div class="hero-slide active">
+                <div class="hero-grid">
+                    <div class="hero-images-wrapper">
+                        <div class="hero-main-card">
+                            <img src="asset/banner-1-left.png" alt="Maya Sree Fashion Main Banner" class="hero-img">
+                        </div>
+                        <div class="hero-sub-card">
+                            <img src="asset/banner-1-right.png" alt="Maya Sree Fashion Showcase" class="hero-img">
+                        </div>
+                        <!-- Carousel Nav buttons inside image view -->
+                        <button class="carousel-control prev" onclick="moveSlide(-1)"><i class="fa-solid fa-chevron-left"></i></button>
+                        <button class="carousel-control next" onclick="moveSlide(1)"><i class="fa-solid fa-chevron-right"></i></button>
+                    </div>
+                    <div class="hero-content">
+                        <span class="hero-tag">DIRECT MANUFACTURER</span>
+                        <h2 class="hero-script">Wholesale Fashion <span class="heart-icon">♡</span></h2>
+                        <h1 class="hero-title">Direct from Manufacturer –<br>your <span class="highlight">savings</span> is here. <span class="heart-icon">♡</span></h1>
+                        <p class="hero-desc">Offering the best quality at true wholesale prices, exclusively for retailers and bulk fashion buyers.</p>
+                        <a href="#" class="btn-shop-now">SHOP NOW <i class="fa-solid fa-arrow-right"></i></a>
+                        
+                        <div class="hero-trust-badges">
+                            <div class="trust-badge">
+                                <div class="badge-icon"><i class="fa-solid fa-gem"></i></div>
+                                <span>PREMIUM QUALITY</span>
+                            </div>
+                            <div class="trust-badge">
+                                <div class="badge-icon"><i class="fa-solid fa-arrow-rotate-left"></i></div>
+                                <span>EASY RETURNS</span>
+                            </div>
+                            <div class="trust-badge">
+                                <div class="badge-icon"><i class="fa-solid fa-lock"></i></div>
+                                <span>SECURE PAYMENT</span>
+                            </div>
+                            <div class="trust-badge">
+                                <div class="badge-icon"><i class="fa-solid fa-truck-fast"></i></div>
+                                <span>FAST DELIVERY</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Slide 2 -->
+            <div class="hero-slide">
+                <div class="hero-grid">
+                    <div class="hero-images-wrapper">
+                        <div class="hero-main-card">
+                            <img src="asset/banner-2-left.png" alt="Maya Sree Fashion Banner 2" class="hero-img">
+                        </div>
+                        <div class="hero-sub-card">
+                            <img src="asset/banner-2-right.png" alt="Maya Sree Fashion Banner 3" class="hero-img">
+                        </div>
+                        <button class="carousel-control prev" onclick="moveSlide(-1)"><i class="fa-solid fa-chevron-left"></i></button>
+                        <button class="carousel-control next" onclick="moveSlide(1)"><i class="fa-solid fa-chevron-right"></i></button>
+                    </div>
+                    <div class="hero-content">
+                        <span class="hero-tag">TRENDING NOW</span>
+                        <h2 class="hero-script">Stretchable Blouses <span class="heart-icon">♡</span></h2>
+                        <h1 class="hero-title">Ready-Made Elegance –<br>crafted for <span class="highlight">comfort</span>. <span class="heart-icon">♡</span></h1>
+                        <p class="hero-desc">Explore premium stretchable readymade blouses in various colors and designer finishes, styled for traditional fits.</p>
+                        <a href="#" class="btn-shop-now">EXPLORE CATALOG <i class="fa-solid fa-arrow-right"></i></a>
+                        
+                        <div class="hero-trust-badges">
+                            <div class="trust-badge">
+                                <div class="badge-icon"><i class="fa-solid fa-gem"></i></div>
+                                <span>PREMIUM QUALITY</span>
+                            </div>
+                            <div class="trust-badge">
+                                <div class="badge-icon"><i class="fa-solid fa-arrow-rotate-left"></i></div>
+                                <span>EASY RETURNS</span>
+                            </div>
+                            <div class="trust-badge">
+                                <div class="badge-icon"><i class="fa-solid fa-lock"></i></div>
+                                <span>SECURE PAYMENT</span>
+                            </div>
+                            <div class="trust-badge">
+                                <div class="badge-icon"><i class="fa-solid fa-truck-fast"></i></div>
+                                <span>FAST DELIVERY</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Real-time Social Ticker Banner -->
+    <section class="ticker-section">
+        <div class="ticker-metrics">
+            <div class="metric-item">
+                <i class="fa-solid fa-eye"></i>
+                <span><strong id="visitorCount">23</strong> Customers viewing</span>
+            </div>
+            <div class="metric-divider"></div>
+            <div class="metric-item">
+                <i class="fa-solid fa-bag-shopping"></i>
+                <span><strong id="orderCount">8</strong> Orders today</span>
+            </div>
+            <div class="metric-divider"></div>
+            <div class="metric-item">
+                <i class="fa-solid fa-star"></i>
+                <span>Rated <strong>4.8★</strong> by 1000+ customers</span>
+            </div>
+        </div>
+
+        <!-- Seamless infinite marquee ticker -->
+        <div class="live-activity-container">
+            <span class="live-title">
+                <span class="live-pulse-dot"></span>
+                LIVE
+            </span>
+            <div class="live-marquee-wrapper">
+                <!-- Original set -->
+                <div class="live-activity-track" aria-live="polite">
+                    <div class="activity-toast">
+                        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=80&q=80" alt="Customer Priya" class="toast-avatar" loading="lazy" width="32" height="32">
+                        <div class="toast-content">
+                            <strong>Priya</strong> · Chennai &nbsp;<span class="toast-action">purchased</span> <span class="toast-highlight">Festive Kurti</span>
+                            <span class="toast-time">2m ago</span>
+                        </div>
+                    </div>
+                    <div class="activity-toast">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=80&q=80" alt="Customer Anitha" class="toast-avatar" loading="lazy" width="32" height="32">
+                        <div class="toast-content">
+                            <strong>Anitha</strong> · Madurai &nbsp;<span class="toast-action">ordered</span> <span class="toast-highlight">Wedding Saree</span>
+                            <span class="toast-time">5m ago</span>
+                        </div>
+                    </div>
+                    <div class="activity-toast">
+                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=80&q=80" alt="Customer Kavya" class="toast-avatar" loading="lazy" width="32" height="32">
+                        <div class="toast-content">
+                            <strong>Kavya</strong> · Coimbatore &nbsp;<span class="toast-action">added</span> <span class="toast-highlight">4 items to cart</span>
+                            <span class="toast-time">8m ago</span>
+                        </div>
+                    </div>
+                    <div class="activity-toast">
+                        <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=80&q=80" alt="Customer Sneha" class="toast-avatar" loading="lazy" width="32" height="32">
+                        <div class="toast-content">
+                            <strong>Sneha</strong> · Salem &nbsp;<span class="toast-action">purchased</span> <span class="toast-highlight">Kids Wear Set</span>
+                            <span class="toast-time">10m ago</span>
+                        </div>
+                    </div>
+                    <div class="activity-toast">
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=80&q=80" alt="Customer Deepa" class="toast-avatar" loading="lazy" width="32" height="32">
+                        <div class="toast-content">
+                            <strong>Deepa</strong> · Tiruppur &nbsp;<span class="toast-action">purchased</span> <span class="toast-highlight">Bridal Lehenga</span>
+                            <span class="toast-time">14m ago</span>
+                        </div>
+                    </div>
+                    <!-- Duplicate set for seamless loop -->
+                    <div class="activity-toast" aria-hidden="true">
+                        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=80&q=80" alt="" class="toast-avatar" loading="lazy" width="32" height="32">
+                        <div class="toast-content">
+                            <strong>Priya</strong> · Chennai &nbsp;<span class="toast-action">purchased</span> <span class="toast-highlight">Festive Kurti</span>
+                            <span class="toast-time">2m ago</span>
+                        </div>
+                    </div>
+                    <div class="activity-toast" aria-hidden="true">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=80&q=80" alt="" class="toast-avatar" loading="lazy" width="32" height="32">
+                        <div class="toast-content">
+                            <strong>Anitha</strong> · Madurai &nbsp;<span class="toast-action">ordered</span> <span class="toast-highlight">Wedding Saree</span>
+                            <span class="toast-time">5m ago</span>
+                        </div>
+                    </div>
+                    <div class="activity-toast" aria-hidden="true">
+                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=80&q=80" alt="" class="toast-avatar" loading="lazy" width="32" height="32">
+                        <div class="toast-content">
+                            <strong>Kavya</strong> · Coimbatore &nbsp;<span class="toast-action">added</span> <span class="toast-highlight">4 items to cart</span>
+                            <span class="toast-time">8m ago</span>
+                        </div>
+                    </div>
+                    <div class="activity-toast" aria-hidden="true">
+                        <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=80&q=80" alt="" class="toast-avatar" loading="lazy" width="32" height="32">
+                        <div class="toast-content">
+                            <strong>Sneha</strong> · Salem &nbsp;<span class="toast-action">purchased</span> <span class="toast-highlight">Kids Wear Set</span>
+                            <span class="toast-time">10m ago</span>
+                        </div>
+                    </div>
+                    <div class="activity-toast" aria-hidden="true">
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=80&q=80" alt="" class="toast-avatar" loading="lazy" width="32" height="32">
+                        <div class="toast-content">
+                            <strong>Deepa</strong> · Tiruppur &nbsp;<span class="toast-action">purchased</span> <span class="toast-highlight">Bridal Lehenga</span>
+                            <span class="toast-time">14m ago</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Shop by Occasion Section -->
+    <!-- <section class="section occasion-section">
+        <div class="section-header text-center">
+            <h2 class="section-title">SHOP BY CATEGORY <span class="heart-icon">♡</span></h2>
+        </div>
+        <div class="occasion-grid category-grid-4">
+            
+            <a href="#" class="occasion-card">
+                <div class="occasion-img-wrapper">
+                    <img src="https://mayasreefashion.com/wp-content/uploads/2025/12/womesn.jpg" alt="Womens Readymade Blouse & Kurtas" class="occasion-img">
+                </div>
+                <div class="occasion-overlay">
+                    <h3 class="occasion-name">Womens Collection</h3>
+                    <span class="btn-explore">SHOP NOW ➔</span>
+                </div>
+            </a>
+           
+            <a href="#" class="occasion-card">
+                <div class="occasion-img-wrapper">
+                    <img src="https://mayasreefashion.com/wp-content/uploads/2025/12/Boys.jpg" alt="Boys T-Shirts & Sets" class="occasion-img">
+                </div>
+                <div class="occasion-overlay">
+                    <h3 class="occasion-name">Boys Collection</h3>
+                    <span class="btn-explore">SHOP NOW ➔</span>
+                </div>
+            </a>
+          
+            <a href="#" class="occasion-card">
+                <div class="occasion-img-wrapper">
+                    <img src="https://mayasreefashion.com/wp-content/uploads/2026/02/mayasree.jpg" alt="Girls Dresses & T-Shirts" class="occasion-img">
+                </div>
+                <div class="occasion-overlay">
+                    <h3 class="occasion-name">Girls Collection</h3>
+                    <span class="btn-explore">SHOP NOW ➔</span>
+                </div>
+            </a>
+            
+            <a href="#" class="occasion-card">
+                <div class="occasion-img-wrapper">
+                    <img src="https://mayasreefashion.com/wp-content/uploads/2025/12/Mens.jpg" alt="Mens Polo T-Shirts" class="occasion-img">
+                </div>
+                <div class="occasion-overlay">
+                    <h3 class="occasion-name">Mens Collection</h3>
+                    <span class="btn-explore">SHOP NOW ➔</span>
+                </div>
+            </a>
+        </div>
+    </section> -->
+
+    <!-- 7. Our Story Legacy Section -->
+    <section class="section story-section">
+        <div class="container story-grid">
+            <!-- Left Side: Founder Profile Image -->
+            <div class="story-image-block">
+                <div class="story-img-frame">
+                    <img src="asset/mother.jpg" alt="Founder Mrs. Archana Ayyapparaj" class="story-founder-img">
+                </div>
+            </div>
+            
+            <!-- Middle Side: Legacy Copy -->
+            <div class="story-content-block">
+                <span class="story-tag">OUR STORY</span>
+                <h2 class="story-title">A Mother's Dream That Became A Fashion Legacy <span class="heart-icon">♡</span></h2>
+                <div class="story-body">
+                    <p><strong>Maya Sree Fashion</strong> was born from a heartfelt vision by <strong>Mrs. Archana Ayyapparaj</strong> - a meaningful future gift for her child.</p>
+                    <p>What began as a mother's dream has grown into a fashion brand built on love, craftsmanship, quality, and purpose.</p>
+                    <p>Supported by <strong>India Knit Fashion</strong>, every collection reflects our commitment to comfort, elegance, and timeless style.</p>
+                </div>
+                <button class="btn-story-read" id="btnStoryRead">READ OUR STORY ➔</button>
+            </div>
+            
+            <!-- Right Side: Stats Panel -->
+            <div class="story-stats-block">
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fa-solid fa-calendar-check"></i></div>
+                    <h3>5+</h3>
+                    <p>Years of Journey</p>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fa-solid fa-users"></i></div>
+                    <h3>1000+</h3>
+                    <p>Happy Customers</p>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fa-solid fa-handshake"></i></div>
+                    <h3>50+</h3>
+                    <p>Trusted Suppliers</p>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fa-solid fa-shield-check"></i></div>
+                    <h3>100%</h3>
+                    <p>Quality Checked</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. Why Customers Love Mayasree -->
+    <section class="section values-section">
+        <div class="section-header text-center">
+            <h2 class="section-title">WHY CUSTOMERS LOVE MAYASREE</h2>
+        </div>
+        <div class="container values-grid">
+            <div class="value-item">
+                <div class="value-icon"><i class="fa-solid fa-shirt"></i></div>
+                <h4>Premium Fabrics</h4>
+                <p>Soft, durable & skin-friendly</p>
+            </div>
+            <div class="value-item">
+                <div class="value-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+                <h4>Latest Fashion</h4>
+                <p>Trendy styles, always updated</p>
+            </div>
+            <div class="value-item">
+                <div class="value-icon"><i class="fa-solid fa-circle-check"></i></div>
+                <h4>100% Quality</h4>
+                <p>Checked before every delivery</p>
+            </div>
+            <div class="value-item">
+                <div class="value-icon"><i class="fa-solid fa-leaf"></i></div>
+                <h4>Eco Friendly</h4>
+                <p>Sustainable fashion for a better tomorrow</p>
+            </div>
+            <div class="value-item">
+                <div class="value-icon"><i class="fa-solid fa-arrows-rotate"></i></div>
+                <h4>Easy Returns</h4>
+                <p>7-Day easy exchange</p>
+            </div>
+            <div class="value-item">
+                <div class="value-icon"><i class="fa-solid fa-headset"></i></div>
+                <h4>Dedicated Support</h4>
+                <p>We're here to help you</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. Dark Stats Banner -->
+    <section class="dark-stats-banner">
+        <div class="container dark-stats-grid">
+            <div class="dark-stat-item">
+                <div class="dark-stat-icon"><i class="fa-solid fa-award"></i></div>
+                <div>
+                    <h3>5+</h3>
+                    <p>Years Building A Legacy</p>
+                </div>
+            </div>
+            <div class="dark-stat-item">
+                <div class="dark-stat-icon"><i class="fa-solid fa-face-smile"></i></div>
+                <div>
+                    <h3>1000+</h3>
+                    <p>Happy Customers</p>
+                </div>
+            </div>
+            <div class="dark-stat-item">
+                <div class="dark-stat-icon"><i class="fa-solid fa-store"></i></div>
+                <div>
+                    <h3>50+</h3>
+                    <p>Trusted Suppliers</p>
+                </div>
+            </div>
+            <div class="dark-stat-item">
+                <div class="dark-stat-icon"><i class="fa-solid fa-clipboard-check"></i></div>
+                <div>
+                    <h3>100%</h3>
+                    <p>Quality Checked</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 10. Best Sellers Showcase -->
+    <section class="section best-sellers-section">
+        <div class="section-header text-center">
+            <h2 class="section-title">BEST SELLERS</h2>
+        </div>
+        
+        <div class="best-sellers-carousel-wrapper">
+            <button class="scroll-control left" onclick="scrollProducts(-1)"><i class="fa-solid fa-chevron-left"></i></button>
+            
+            <div class="products-grid" id="productsGrid">
+                <!-- Product 1 -->
+                <div class="product-card">
+                    <span class="product-tag selling-fast">Selling Fast</span>
+                    <div class="product-image-container">
+                        <img src="asset/Mustard-Yellow-Stretchable-Readymade-Blouse.jpeg" alt="Mustard Yellow Stretchable Blouse" class="product-image">
+                        <button class="btn-wishlist"><i class="fa-regular fa-heart"></i></button>
+                        <div class="quick-add">
+                            <span class="quick-add-title">Quick Add</span>
+                            <div class="size-options">
+                                <span onclick="addToCartMock('Mustard Yellow Blouse', 'XS-S')">XS</span>
+                                <span onclick="addToCartMock('Mustard Yellow Blouse', 'M-L')">M</span>
+                                <span onclick="addToCartMock('Mustard Yellow Blouse', 'XL')">XL</span>
+                                <span onclick="addToCartMock('Mustard Yellow Blouse', 'XXL')">XXL</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h4 class="product-title">Mustard Yellow Stretchable Blouse</h4>
+                        <div class="product-price">
+                            <span class="current-price">₹399</span>
+                            <span class="old-price">₹599</span>
+                        </div>
+                        <div class="product-rating">
+                            <span class="stars"><i class="fa-solid fa-star"></i> 4.8</span>
+                            <span class="reviews-count">(120)</span>
+                            <span class="product-live-view"><i class="fa-regular fa-eye"></i> 18 viewing</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card">
+                    <span class="product-tag only-left">Only 6 Left</span>
+                    <div class="product-image-container">
+                        <img src="asset/Bottle-Green-Designer-Stretchable-Blouse.jpeg" alt="Bottle Green Designer Blouse" class="product-image">
+                        <button class="btn-wishlist"><i class="fa-regular fa-heart"></i></button>
+                        <div class="quick-add">
+                            <span class="quick-add-title">Quick Add</span>
+                            <div class="size-options">
+                                <span onclick="addToCartMock('Bottle Green Blouse', 'XS-S')">XS</span>
+                                <span onclick="addToCartMock('Bottle Green Blouse', 'M-L')">M</span>
+                                <span onclick="addToCartMock('Bottle Green Blouse', 'XL')">XL</span>
+                                <span onclick="addToCartMock('Bottle Green Blouse', 'XXL')">XXL</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h4 class="product-title">Bottle Green Designer Stretchable Blouse</h4>
+                        <div class="product-price">
+                            <span class="current-price">₹449</span>
+                            <span class="old-price">₹699</span>
+                        </div>
+                        <div class="product-rating">
+                            <span class="stars"><i class="fa-solid fa-star"></i> 4.7</span>
+                            <span class="reviews-count">(95)</span>
+                            <span class="product-live-view"><i class="fa-regular fa-eye"></i> 12 viewing</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card">
+                    <span class="product-tag trending">Trending</span>
+                    <div class="product-image-container">
+                        <img src="asset/Premium-Stretchable-Readymade-Blouse.jpeg" alt="Premium Stretchable Blouse Magenta" class="product-image">
+                        <button class="btn-wishlist"><i class="fa-regular fa-heart"></i></button>
+                        <div class="quick-add">
+                            <span class="quick-add-title">Quick Add</span>
+                            <div class="size-options">
+                                <span onclick="addToCartMock('Magenta Blouse', 'XS-S')">XS</span>
+                                <span onclick="addToCartMock('Magenta Blouse', 'M-L')">M</span>
+                                <span onclick="addToCartMock('Magenta Blouse', 'XL')">XL</span>
+                                <span onclick="addToCartMock('Magenta Blouse', 'XXL')">XXL</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h4 class="product-title">Premium Stretchable Blouse - Magenta Colour</h4>
+                        <div class="product-price">
+                            <span class="current-price">₹499</span>
+                            <span class="old-price">₹799</span>
+                        </div>
+                        <div class="product-rating">
+                            <span class="stars"><i class="fa-solid fa-star"></i> 4.5</span>
+                            <span class="reviews-count">(78)</span>
+                            <span class="product-live-view"><i class="fa-regular fa-eye"></i> 21 viewing</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card">
+                    <span class="product-tag new-arrival">New Arrival</span>
+                    <div class="product-image-container">
+                        <img src="asset/Baby-Girls-Floral-Print-Cotton.jpeg" alt="Baby Girls Floral Print Cotton Dress" class="product-image">
+                        <button class="btn-wishlist"><i class="fa-regular fa-heart"></i></button>
+                        <div class="quick-add">
+                            <span class="quick-add-title">Quick Add</span>
+                            <div class="size-options">
+                                <span onclick="addToCartMock('Girls Floral Dress', '1-2Y')">1-2Y</span>
+                                <span onclick="addToCartMock('Girls Floral Dress', '3-4Y')">3-4Y</span>
+                                <span onclick="addToCartMock('Girls Floral Dress', '5-6Y')">5-6Y</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h4 class="product-title">Baby Girls Floral Print Cotton Dress 🌸</h4>
+                        <div class="product-price">
+                            <span class="current-price">₹349</span>
+                            <span class="old-price">₹549</span>
+                        </div>
+                        <div class="product-rating">
+                            <span class="stars"><i class="fa-solid fa-star"></i> 4.7</span>
+                            <span class="reviews-count">(62)</span>
+                            <span class="product-live-view"><i class="fa-regular fa-eye"></i> 16 viewing</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 5 -->
+                <div class="product-card">
+                    <span class="product-tag most-loved">Most Loved</span>
+                    <div class="product-image-container">
+                        <img src="asset/Baby-Girl-Sleeveless-Striped-Dress.jpeg" alt="Baby Girl Sleeveless Striped Dress" class="product-image">
+                        <button class="btn-wishlist"><i class="fa-regular fa-heart"></i></button>
+                        <div class="quick-add">
+                            <span class="quick-add-title">Quick Add</span>
+                            <div class="size-options">
+                                <span onclick="addToCartMock('Girls Striped Dress', '1-2Y')">1-2Y</span>
+                                <span onclick="addToCartMock('Girls Striped Dress', '3-4Y')">3-4Y</span>
+                                <span onclick="addToCartMock('Girls Striped Dress', '5-6Y')">5-6Y</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h4 class="product-title">Baby Girl Sleeveless Striped Dress 💛</h4>
+                        <div class="product-price">
+                            <span class="current-price">₹299</span>
+                            <span class="old-price">₹499</span>
+                        </div>
+                        <div class="product-rating">
+                            <span class="stars"><i class="fa-solid fa-star"></i> 4.8</span>
+                            <span class="reviews-count">(85)</span>
+                            <span class="product-live-view"><i class="fa-regular fa-eye"></i> 11 viewing</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <button class="scroll-control right" onclick="scrollProducts(1)"><i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+        
+        <div class="text-center mt-3">
+            <button class="btn-view-all">VIEW ALL BEST SELLERS ➔</button>
+        </div>
+    </section>
+
+    <!-- 11. Customer Social Proof & Video Brand Section -->
+    <section class="section media-reviews-section">
+        <div class="media-reviews-grid">
+            <!-- Left Side: Real Women. Real Moments. -->
+            <div class="customer-gallery-block">
+                <h3 class="block-title">REAL WOMEN. REAL MOMENTS.</h3>
+                <div class="customer-cards-grid">
+                    <!-- Card 1 -->
+                    <div class="customer-review-card">
+                        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=150&q=80" alt="Reviewer Priya" class="review-avatar">
+                        <div class="review-meta">
+                            <strong>Priya S.</strong>
+                            <span class="review-city">Chennai</span>
+                            <span class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span>
+                            <span class="review-product">Festive Anarkali</span>
+                        </div>
+                    </div>
+                    <!-- Card 2 -->
+                    <div class="customer-review-card">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=150&q=80" alt="Reviewer Anitha R" class="review-avatar">
+                        <div class="review-meta">
+                            <strong>Anitha R.</strong>
+                            <span class="review-city">Madurai</span>
+                            <span class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span>
+                            <span class="review-product">Straight Kurta</span>
+                        </div>
+                    </div>
+                    <!-- Card 3 -->
+                    <div class="customer-review-card">
+                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=150&q=80" alt="Reviewer Kavya" class="review-avatar">
+                        <div class="review-meta">
+                            <strong>Kavya M.</strong>
+                            <span class="review-city">Coimbatore</span>
+                            <span class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span>
+                            <span class="review-product">Wedding Collection</span>
+                        </div>
+                    </div>
+                    <!-- Card 4 -->
+                    <div class="customer-review-card">
+                        <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=150&q=80" alt="Reviewer Sneha" class="review-avatar">
+                        <div class="review-meta">
+                            <strong>Sneha V.</strong>
+                            <span class="review-city">Erode</span>
+                            <span class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span>
+                            <span class="review-product">A-Line Kurta</span>
+                        </div>
+                    </div>
+                    <!-- Card 5 -->
+                    <div class="customer-review-card">
+                        <img src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format&fit=crop&w=150&q=80" alt="Reviewer Meera" class="review-avatar">
+                        <div class="review-meta">
+                            <strong>Meera K.</strong>
+                            <span class="review-city">Salem</span>
+                            <span class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span>
+                            <span class="review-product">Designer Set</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="text-center mt-3">
+                    <button class="btn-customer-photos">SEE MORE CUSTOMER PHOTOS ➔</button>
+                </div>
+            </div>
+            
+            <!-- Right Side: See Maya Sree Fashion Come To Life -->
+            <div class="video-brand-block">
+                <h3 class="block-title">SEE MAYA SREE FASHION COME TO LIFE</h3>
+                <div class="video-interactive-container">
+                    <div class="video-thumbnail-wrapper" id="videoPlayBtn">
+                        <img src="https://images.unsplash.com/photo-1608962714026-af9a76d88f6a?auto=format&fit=crop&w=800&q=80" alt="Video cover" class="video-cover-img">
+                        <div class="play-overlay">
+                            <div class="play-circle"><i class="fa-solid fa-play"></i></div>
+                        </div>
+                        <div class="video-vertical-tabs">
+                            <span class="v-tab active">Process & Fabrics</span>
+                            <span class="v-tab">Skilled Craftsmanship</span>
+                            <span class="v-tab">Healthy Wash/Dye</span>
+                            <span class="v-tab">Made with Love</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="text-center mt-3">
+                    <button class="btn-watch-story" id="btnWatchStory">WATCH OUR STORY ➔</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 12. Complete the Look, Trending Collections & WhatsApp Assistant -->
+    <section class="section mix-match-section">
+        <div class="container mix-match-grid">
+            <!-- Column 1: Complete the Look -->
+            <div class="complete-look-block">
+                <h3 class="block-title">COMPLETE THE LOOK</h3>
+                <div class="look-card">
+                    <div class="look-product-showcase">
+                        <div class="look-item-thumb" title="Kurti">
+                            <img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=150&q=80" alt="Kurti">
+                            <span>Kurti</span>
+                        </div>
+                        <span class="plus-sign">+</span>
+                        <div class="look-item-thumb" title="Dupatta">
+                            <img src="https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&w=150&q=80" alt="Dupatta">
+                            <span>Dupatta</span>
+                        </div>
+                        <span class="plus-sign">+</span>
+                        <div class="look-item-thumb" title="Handbag">
+                            <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=150&q=80" alt="Handbag">
+                            <span>Handbag</span>
+                        </div>
+                        <span class="plus-sign">+</span>
+                        <div class="look-item-thumb" title="Accessories">
+                            <img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=150&q=80" alt="Accessories">
+                            <span>Accessories</span>
+                        </div>
+                    </div>
+                    <div class="look-summary">
+                        <p>Buy this styled ensemble and get a flat 15% discount!</p>
+                        <button class="btn-shop-look">SHOP THE LOOK ➔</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Column 2: Trending Collections -->
+            <div class="trending-collections-block">
+                <h3 class="block-title">TRENDING COLLECTIONS</h3>
+                <div class="trending-bubbles-container">
+                    <div class="bubble-item">
+                        <img src="https://images.unsplash.com/photo-1609357605129-26f69add5d6e?auto=format&fit=crop&w=150&q=80" alt="Wedding Wear">
+                        <span>Wedding Wear</span>
+                    </div>
+                    <div class="bubble-item">
+                        <img src="asset/festive-collection.jpg" alt="Festive Collection">
+                        <span>Festive Collection</span>
+                    </div>
+                    <div class="bubble-item">
+                        <img src="https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&w=150&q=80" alt="Summer Collection">
+                        <span>Summer Collection</span>
+                    </div>
+                    <div class="bubble-item">
+                        <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=150&q=80" alt="Office Wear">
+                        <span>Office Wear</span>
+                    </div>
+                    <div class="bubble-item">
+                        <img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=150&q=80" alt="Premium Elites">
+                        <span>Premium Elites</span>
+                    </div>
+                </div>
+                <div class="text-center mt-3">
+                    <button class="btn-explore-collections">EXPLORE COLLECTIONS ➔</button>
+                </div>
+            </div>
+
+            <!-- Column 3: Need Help Choosing Expert Widget -->
+            <div class="whatsapp-assistant-block">
+                <div class="expert-chat-card">
+                    <div class="expert-header">
+                        <h4>NEED HELP CHOOSING?</h4>
+                        <p>Chat directly with our Fashion Expert</p>
+                    </div>
+                    <div class="expert-body">
+                        <ul class="chat-features">
+                            <li><span class="check-icon"><i class="fa-solid fa-check"></i></span> Size Selection</li>
+                            <li><span class="check-icon"><i class="fa-solid fa-check"></i></span> Style Suggestions</li>
+                            <li><span class="check-icon"><i class="fa-solid fa-check"></i></span> Product Availability</li>
+                            <li><span class="check-icon"><i class="fa-solid fa-check"></i></span> Order Tracking</li>
+                            <li><span class="check-icon"><i class="fa-solid fa-check"></i></span> Exchange Support</li>
+                        </ul>
+                        <a href="https://wa.me/919894389653" target="_blank" class="btn-whatsapp-chat">
+                            <i class="fa-brands fa-whatsapp"></i> CHAT ON WHATSAPP
+                        </a>
+                    </div>
+                    <div class="expert-phone-mock">
+                        <div class="mock-screen">
+                            <div class="mock-header"><i class="fa-brands fa-whatsapp"></i> Maya Sree Expert</div>
+                            <div class="mock-chat-bubble received">Hello! How can I help you choose your outfit today?</div>
+                            <div class="mock-chat-bubble sent">I'm looking for a Festive Kurti in size L.</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 13. Follow Us & Become Insider Banner -->
+    <section class="section social-insider-section">
+        <!-- Instagram Feed Grid -->
+        <div class="insta-section">
+            <h3 class="social-title">FOLLOW OUR JOURNEY</h3>
+            <p class="social-handle">@mayasreefashion</p>
+            <div class="insta-grid">
+                <div class="insta-item">
+                    <img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=300&q=80" alt="Instagram Post 1">
+                    <div class="insta-overlay"><i class="fa-brands fa-instagram"></i></div>
+                </div>
+                <div class="insta-item">
+                    <img src="https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&w=300&q=80" alt="Instagram Post 2">
+                    <div class="insta-overlay"><i class="fa-brands fa-instagram"></i></div>
+                </div>
+                <div class="insta-item">
+                    <img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=300&q=80" alt="Instagram Post 3">
+                    <div class="insta-overlay"><i class="fa-brands fa-instagram"></i></div>
+                </div>
+                <div class="insta-item">
+                    <img src="https://images.unsplash.com/photo-1608962714026-af9a76d88f6a?auto=format&fit=crop&w=300&q=80" alt="Instagram Post 4">
+                    <div class="insta-overlay"><i class="fa-brands fa-instagram"></i></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Insider Club Form Box -->
+        <div class="insider-block">
+            <div class="insider-banner-card">
+                <div class="insider-info">
+                    <h4>BECOME A MAYA SREE INSIDER</h4>
+                    <div class="insider-perks">
+                        <div class="perk"><i class="fa-solid fa-coins"></i> Earn Points on Every Order</div>
+                        <div class="perk"><i class="fa-solid fa-cake-candles"></i> Birthday Special Offers</div>
+                        <div class="perk"><i class="fa-solid fa-star"></i> Early Access to New Collections</div>
+                        <div class="perk"><i class="fa-solid fa-tags"></i> Referral Rewards & Discounts</div>
+                    </div>
+                    <button class="btn-insider-join" id="insiderJoinBtn">JOIN NOW • IT'S FREE ➔</button>
+                </div>
+                
+                <div class="whatsapp-club-box">
+                    <span class="badge-discount">GET ₹150 OFF</span>
+                    <h5>ON YOUR FIRST ORDER</h5>
+                    <p>Join our WhatsApp Club & be the first to know about new launches & offers!</p>
+                    <form class="whatsapp-club-form" onsubmit="event.preventDefault(); alert('Thank you for joining our WhatsApp Club! Code: MSF150 sent to your number.');">
+                        <input type="tel" placeholder="Enter WhatsApp Number" required class="club-input">
+                        <button type="submit" class="club-submit-btn">JOIN NOW</button>
+                    </form>
+                    <span class="privacy-note">We respect your privacy. No spam, ever.</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 14. Interactive Sizing & FAQs Section -->
+    <section class="section faq-section">
+        <div class="container faq-container">
+            <h2 class="section-title text-center">Frequently Asked Questions</h2>
+            <div class="accordion-list">
+                <!-- FAQ Item 1 -->
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        <span>What is your return/exchange policy?</span>
+                        <span class="icon-toggle"><i class="fa-solid fa-plus"></i></span>
+                    </button>
+                    <div class="accordion-body">
+                        <p>We offer a hassle-free 7-day exchange and return policy. Outfits must be unworn, unwashed, and in their original packaging with tags intact. Reverse pick-up is arranged automatically.</p>
+                    </div>
+                </div>
+                <!-- FAQ Item 2 -->
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        <span>How long will my order take to arrive?</span>
+                        <span class="icon-toggle"><i class="fa-solid fa-plus"></i></span>
+                    </button>
+                    <div class="accordion-body">
+                        <p>Standard delivery takes 3 to 5 business days for major metro cities and 5 to 7 business days for other regions across India. Express shipping options are available at checkout.</p>
+                    </div>
+                </div>
+                <!-- FAQ Item 3 -->
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        <span>Do you offer cash on delivery (COD)?</span>
+                        <span class="icon-toggle"><i class="fa-solid fa-plus"></i></span>
+                    </button>
+                    <div class="accordion-body">
+                        <p>Yes, we offer Cash on Delivery across most pin codes in India for orders below ₹10,000. Online payments receive additional promotional benefits.</p>
+                    </div>
+                </div>
+                <!-- FAQ Item 4 -->
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        <span>How do I choose the right size?</span>
+                        <span class="icon-toggle"><i class="fa-solid fa-plus"></i></span>
+                    </button>
+                    <div class="accordion-body">
+                        <p>Please check our detailed Sizing Guide available on every product page. If you are between sizes, we recommend selecting one size up for a more comfortable ethnic wear fit.</p>
+                    </div>
+                </div>
+                <!-- FAQ Item 5 -->
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        <span>How can I contact support?</span>
+                        <span class="icon-toggle"><i class="fa-solid fa-plus"></i></span>
+                    </button>
+                    <div class="accordion-body">
+                        <p>You can contact our support team via email at support@mayasreefashion.com, call us at +91 98943 89653, or chat directly via the WhatsApp Floating Widget available on the bottom right.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-3">
+                <button class="btn-faq-all">VIEW ALL FAQS</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 15. Luxury Dark Footer -->
+    <footer class="luxury-footer">
+        <div class="container footer-grid">
+            <!-- Brand Column -->
+            <div class="footer-col brand-col">
+                <div class="footer-brand-logo">
+                    <img src="https://mayasreefashion.com/wp-content/uploads/2026/06/maya-sree-new-logo.png" alt="">
+                    <span class="logo-text">MAYA SREE FASHION</span>
+                </div>
+                <p class="brand-bio">A mother's dream, a fashion legacy. Handcrafted premium Indian wear designed for your comfort and timeless elegance.</p>
+                <div class="footer-socials">
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-pinterest-p"></i></a>
+                    <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <!-- Shop Directory -->
+            <div class="footer-col">
+                <h4>SHOP</h4>
+                <ul>
+                    <li><a href="#">Women</a></li>
+                    <li><a href="#">Kids</a></li>
+                    <li><a href="#">New Arrivals</a></li>
+                    <li><a href="#">Best Sellers</a></li>
+                    <li><a href="#">Wedding Collection</a></li>
+                    <li><a href="#">Festive Collection</a></li>
+                    <li><a href="#">Offers</a></li>
+                </ul>
+            </div>
+
+            <!-- Customer Care -->
+            <div class="footer-col">
+                <h4>CUSTOMER CARE</h4>
+                <ul>
+                    <li><a href="#">Shipping Policy</a></li>
+                    <li><a href="#">Return & Exchange</a></li>
+                    <li><a href="#">FAQ's</a></li>
+                    <li><a href="#">Size Guide</a></li>
+                    <li><a href="#">Track Your Order</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                </ul>
+            </div>
+
+            <!-- About Company -->
+            <div class="footer-col">
+                <h4>ABOUT US</h4>
+                <ul>
+                    <li><a href="#">Our Story</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Press & Media</a></li>
+                    <li><a href="#">Terms & Conditions</a></li>
+                    <li><a href="#">Sitemap</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact Coordinates -->
+            <div class="footer-col contact-col">
+                <h4>CONTACT US</h4>
+                <ul class="contact-details">
+                    <li><i class="fa-solid fa-phone"></i> +91 98943 89653</li>
+                    <li><i class="fa-solid fa-envelope"></i> support@mayasreefashion.com</li>
+                    <li><i class="fa-solid fa-location-dot"></i> 123, Fashion Street, Coimbatore - 641001, Tamil Nadu, India.</li>
+                    <li class="gstin-badge"><i class="fa-solid fa-file-invoice"></i> GSTIN: 33ABCDE1234F1Z5</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container footer-bottom-flex">
+                <div class="copyright">
+                    &copy; 2026 Maya Sree Fashion. All Rights Reserved.
+                </div>
+                <!-- Payment methods -->
+                <div class="payment-methods">
+                    <span class="payment-title">WE ACCEPT:</span>
+                    <i class="fa-brands fa-cc-visa" title="Visa"></i>
+                    <i class="fa-brands fa-cc-mastercard" title="Mastercard"></i>
+                    <i class="fa-brands fa-cc-paypal" title="Paypal"></i>
+                    <span class="custom-pay-icon" title="UPI">UPI</span>
+                    <span class="custom-pay-icon" title="RuPay">RuPay</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Action Button -->
+    <a href="https://wa.me/919894389653" target="_blank" class="whatsapp-floating-fab" id="whatsappFloatingBtn">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- 16. Modals (Founder Story & Video Player) -->
+    <!-- Founder Story Modal -->
+    <div class="modal" id="storyModal">
+        <div class="modal-content">
+            <button class="modal-close" id="storyModalClose"><i class="fa-solid fa-xmark"></i></button>
+            <div class="modal-header">
+                <h3>Our Legacy - A Mother's Gift</h3>
+            </div>
+            <div class="modal-body">
+                <p>Maya Sree Fashion was founded with a clear dream: to create beautiful, sustainable, and comfortable clothing that celebrates Indian craftsmanship while offering contemporary layouts.</p>
+                <p>Collaborating with local handloom weaving societies and India Knit Fashion, we bring you selected threads stitched by traditional dressmakers, assuring premium material and quality checked finishing.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Video Modal Player -->
+    <div class="modal" id="videoModal">
+        <div class="modal-content video-modal-content">
+            <button class="modal-close" id="videoModalClose"><i class="fa-solid fa-xmark"></i></button>
+            <div class="video-aspect-wrapper">
+                <!-- Using a fallback placeholder embed, custom styling for look-and-feel -->
+                <div class="mock-video-player">
+                    <div class="mock-video-inner">
+                        <i class="fa-solid fa-play"></i>
+                        <span>Playing Brand Documentary video...</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom Logic Script -->
+    <script src="script.js"></script>
+</body>
+</html>
