@@ -2,7 +2,7 @@
    Maya Sree Fashion - Client-Side Interactive Behaviors
    ========================================================================== */
 
-document.addEventListener('DOMContentLoaded', () => {
+const initializeSite = () => {
     initAnnouncementSlider();
     initHeroCarousel();
     initLiveTickerSimulations();
@@ -11,7 +11,61 @@ document.addEventListener('DOMContentLoaded', () => {
     initFAQAccordions();
     initVideoBrandTabActions();
     initModals();
-});
+    initHeaderScrollBehavior();
+};
+
+if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initializeSite);
+} else {
+    initializeSite();
+}
+
+/* 11. Header scroll behavior: hide announcement when scrolling down */
+function initHeaderScrollBehavior() {
+    const announcement = document.querySelector('.announcement-bar');
+    const header = document.querySelector('.main-header');
+    if (!announcement || !header) return;
+
+    if ('scrollRestoration' in history) {
+        history.scrollRestoration = 'manual';
+    }
+
+    let ticking = false;
+
+    const checkScroll = () => {
+        const threshold = announcement.offsetHeight || 40;
+        if (window.scrollY > threshold) {
+            if (!document.body.classList.contains('hide-top')) {
+                document.body.classList.add('hide-top');
+                // ensure body has correct top padding so content doesn't jump
+                document.body.style.paddingTop = header.offsetHeight + 'px';
+            }
+        } else {
+            if (document.body.classList.contains('hide-top')) {
+                document.body.classList.remove('hide-top');
+                document.body.style.paddingTop = '';
+                header.style.position = '';
+                header.style.top = '';
+            }
+        }
+        ticking = false;
+    };
+
+    window.addEventListener('scroll', () => {
+        if (!ticking) {
+            window.requestAnimationFrame(checkScroll);
+            ticking = true;
+        }
+    }, { passive: true });
+
+    window.addEventListener('load', () => {
+        window.scrollTo(0, 0);
+        checkScroll();
+    });
+
+    // run on DOMContentLoaded to set correct state
+    checkScroll();
+}
 
 /* 1. Announcement Ticker Auto-rotation */
 function initAnnouncementSlider() {
