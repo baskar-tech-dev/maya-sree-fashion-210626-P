@@ -2804,12 +2804,33 @@ img {
     .hero-main-card {
         width: 200px;
         height: 300px;
+        margin: 0 auto;
     }
     
     .hero-sub-card {
         width: 160px;
         height: 240px;
-        right: 20px;
+        right: 16px;
+    }
+
+    .hero-images-wrapper {
+        justify-content: center;
+        width: 100%;
+        max-width: 100%;
+        padding: 20px 0;
+    }
+
+    .carousel-control {
+        top: 50%;
+        transform: translateY(-50%);
+    }
+
+    .carousel-control.prev {
+        left: 12px;
+    }
+
+    .carousel-control.next {
+        right: 12px;
     }
     
     .hero-trust-badges {
@@ -2828,6 +2849,17 @@ img {
     .dark-stats-grid {
         grid-template-columns: 1fr;
         justify-items: center;
+    }
+
+    .dark-stat-item {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 12px;
+    }
+
+    .dark-stat-icon {
+        margin-bottom: 8px;
     }
     
     .products-grid {
@@ -2964,7 +2996,7 @@ body.hide-top .main-header {
 
     .dark-stat-item {
         flex-direction: column;
-        align-items: flex-start;
+        align-items: center;
         gap: 10px;
     }
 
